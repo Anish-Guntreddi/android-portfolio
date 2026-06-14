@@ -1,0 +1,38 @@
+# ---- Android / Gradle build output ----
+build/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.aar
+*.ap_
+*.dex
+*.class
+
+# ---- Local config (machine-specific) ----
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs ----
+*.log
+
+# ---- Local AI tooling / memory (not part of the portfolio) ----
+.claude/
+.remember/
+CLAUDE.md
+prompts/
