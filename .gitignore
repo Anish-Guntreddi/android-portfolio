@@ -31,6 +31,9 @@ Thumbs.db
 # ---- Logs ----
 *.log
 
+# ---- Tooling scratch ----
+.playwright-mcp/
+
 # ---- Local AI tooling / memory (not part of the portfolio) ----
 .claude/
 .remember/
